@@ -1,0 +1,13 @@
+name,day,time,category,location,cost,notes
+Flight to Tokyo (HND),1,08:30,Transport,Haneda Airport,750.00,Arrive mid-morning; buy Suica card
+Check in at Shinjuku Hotel,1,14:00,Lodging,Shinjuku,180.00,3 nights booked
+Dinner at Omoide Yokocho,1,19:00,Food,Shinjuku,35.00,Tiny yakitori alley
+Senso-ji Temple,2,09:30,Sightseeing,Asakusa,0.00,Free entry; visit Nakamise street
+Sushi lunch at Tsukiji Outer Market,2,12:30,Food,Tsukiji,45.00,Try the tuna
+TeamLab Planets,2,16:00,Sightseeing,Toyosu,32.00,Book tickets in advance
+Shibuya Crossing & Hachiko,3,10:00,Sightseeing,Shibuya,0.00,Iconic scramble crossing
+Shopping at Shibuya 109,3,13:00,Shopping,Shibuya,120.00,Fashion and souvenirs
+Ramen dinner at Ichiran,3,18:30,Food,Shibuya,18.00,Solo booth ramen
+Day trip to Hakone,4,08:00,Transport,Hakone,60.00,Romancecar round trip
+Hakone Open-Air Museum,4,11:00,Sightseeing,Hakone,16.00,Outdoor sculptures + Picasso hall
+Return flight home,5,11:00,Transport,Haneda Airport,750.00,Leave hotel by 08:00
